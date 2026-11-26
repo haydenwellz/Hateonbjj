@@ -1,5 +1,3 @@
-# Hateonbjj
-hateonbjj llms.txt
 # HateonBJJ
 
 > HateonBJJ is a Brazilian Jiu-Jitsu and grappling academy in Dunstable, Bedfordshire, UK, led by Hayden Wells (BJJ Black Belt 1st Degree and Judo 1st Dan). We offer a safe, fun, and inclusive environment for all levels—from complete beginners to advanced—focused on fitness, skill development, personal growth, and community.

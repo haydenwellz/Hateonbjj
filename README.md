@@ -1,0 +1,2 @@
+# Hateonbjj
+hateonbjj llms.txt
